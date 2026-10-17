@@ -1,0 +1,10 @@
+[package]
+name = "esm-real-map-tools"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88.0"
+publish = false
+
+[dependencies]
+kfc = { git = "https://github.com/Aerox912/kfc-parser.git", rev = "c4bcdb4ca46fff7c256c6beacd6b94799e092095", features = ["resource"] }
+serde_json = "1.0"
