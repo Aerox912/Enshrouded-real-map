@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "product": "Shroudweave HD Map",
+  "version": "0.2.1",
+  "sourceStatus": "private candidate; combined native and migration acceptance pending",
+  "sourceArchiveSha256": "d2359b844f508bc8681665dd865a0bc9e71bba6c96994a75aa2c1e561362f8b0",
+  "includedSourceFiles": [
+    {
+      "path": "mods/esm-real-map/CREDITS.md",
+      "bytes": 883,
+      "sha256": "5d2a7d2b75d3198fd965991812e69dfee590cb183b3c65fefeeafdcfe9e6c750"
+    },
+    {
+      "path": "mods/esm-real-map/extended.mod.json",
+      "bytes": 393,
+      "sha256": "ea52c8dff15621f6586a4d3d32e8b7430217f8da8fd71a96ba3ce8c913d03e65"
+    },
+    {
+      "path": "mods/esm-real-map/mod.json",
+      "bytes": 351,
+      "sha256": "17415e7ec776aa69a537b16f1bd4a95c5afb45087c72828b64dfc40279dfa2a7"
+    },
+    {
+      "path": "mods/esm-real-map/README.md",
+      "bytes": 2198,
+      "sha256": "44bb2c0c2e9dc102133345d93d8954b6fc75806d6ab192a3647d8e42d72227e2"
+    },
+    {
+      "path": "mods/esm-real-map/src/mod.lua",
+      "bytes": 5043,
+      "sha256": "46330922af115df32adaecc6af73172ae3a7036c75de870bb29131195aea3c44"
+    },
+    {
+      "path": "mods/esm-real-map/src/profile.lua",
+      "bytes": 1297,
+      "sha256": "09b319ef1481356bb5c04ddfe2c2d96e3734bf91b8a93f343c56ac817f229fe8"
+    },
+    {
+      "path": "mods/esm-real-map/src/zoom.lua",
+      "bytes": 2299,
+      "sha256": "7e6095fe132eb909b028bb709e495439e8ac24b3cc16eda5b30a54788b65692c"
+    }
+  ],
+  "withheldPayloads": [
+    {
+      "path": "mods/esm-real-map/assets/map.rgba",
+      "bytes": 22369620,
+      "sha256": "90bc074aafe1a5a4bcd250ef9cb28623b12f1c280602a066335af90f423a5fb0",
+      "reason": "Privately supplied artwork; redistribution is not authorized."
+    },
+    {
+      "path": "mods/esm-real-map/assets/map-shader.bin",
+      "bytes": 48200,
+      "sha256": "60de8c34784d0452e06fe4d1c5b1f26d81e7cf9b3a8c8689e85cd79ff8ccddf4",
+      "reason": "Generated from game assets; redistribution is not authorized."
+    }
+  ],
+  "licenseStatus": "No license is assigned to this source snapshot; keep this repository private pending licensing review."
+}
