@@ -1,0 +1,9 @@
+{
+  "id": "esm-real-map",
+  "name": "Shroudweave HD Map",
+  "version": "0.2.1",
+  "authors": ["Aerox912"],
+  "description": "Private HD terrain and extended map zoom candidate. Requires the matching reviewed startup migration and native zoom support.",
+  "dependencies": [{"id": "shroudforge-api", "version": "=1.0.0"}],
+  "capabilities": ["patch"]
+}
