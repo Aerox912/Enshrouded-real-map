@@ -1,0 +1,24 @@
+name: Source-bound HD Map component
+on:
+  push:
+    branches: [main, release/hd-map-0.2.1]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: windows-2022
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Verify component packaging and failure cases
+        run: python -m unittest discover -s ci -p test_package_hd_map.py -v
+      - name: Package exact source and assets
+        run: python ci/package_hd_map.py --output dist
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # pinned action
+        with:
+          name: shroudweave-hd-map-0.2.1-${{ github.run_id }}
+          path: dist/*
+          if-no-files-found: error
