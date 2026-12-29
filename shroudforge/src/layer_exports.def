@@ -1,0 +1,5 @@
+LIBRARY "hd_map_lod_layer"
+EXPORTS
+    vkGetInstanceProcAddr
+    vkGetDeviceProcAddr
+    vkNegotiateLoaderLayerInterfaceVersion
