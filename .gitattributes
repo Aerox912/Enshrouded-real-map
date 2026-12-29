@@ -1,2 +1,3 @@
 # Preserve the exact frozen source and payload bytes consumed by CI.
 /mods/esm-real-map/** -text
+/shroudforge/** -text

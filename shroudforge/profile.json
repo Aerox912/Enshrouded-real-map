@@ -1,0 +1,35 @@
+{
+  "package": "esm-real-map",
+  "version": "0.3.0",
+  "gameRevision": "61732d6776e2abc427953b8fda29ea5143e78c51",
+  "steamBuild": 27410447,
+  "map": {
+    "width": 8192,
+    "height": 8192,
+    "mipLevels": 14,
+    "format": "BC7 UNORM"
+  },
+  "assets": {
+    "map-preview.bc7": {
+      "bytes": 1402224,
+      "sha256": "48ca408bec7533daf48e15ab9b6e74a0c343c461e1b74714ccf1b6060a57d022"
+    },
+    "map-shader.bin": {
+      "bytes": 48200,
+      "sha256": "60de8c34784d0452e06fe4d1c5b1f26d81e7cf9b3a8c8689e85cd79ff8ccddf4"
+    },
+    "map.bc7": {
+      "bytes": 89478512,
+      "sha256": "fdf0a3745a6be2287f81b8b0c50ef0ea4e5b3dbaaea9240563a3812c22b74748"
+    }
+  },
+  "sourceSteamBuild": 26430625,
+  "sourceGameRevision": 1287369,
+  "imageSha256": "189a2b130a91ebcd87a5735c48e54ec6f6e29f8c91db6d49c3fece672add8478",
+  "terrainShader": {
+    "source": "e4aadfeee0b903db28877424e6c37233aa29f7baf37ad23167eef608188be50b",
+    "candidate": "8e8b9db4a9eb7203a1e21208da0baaba2f3a2fb8231fd84622f912b1fafb5a1d",
+    "contours": false,
+    "terrainMipBias": -0.5
+  }
+}

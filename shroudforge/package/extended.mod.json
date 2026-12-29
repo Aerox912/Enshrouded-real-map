@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "targets": [
+    "client"
+  ],
+  "launcher": "SF",
+  "settings": {
+    "ExtendedZoom": {
+      "value": false,
+      "label": "Extended zoom out",
+      "description": "Extend the map zoom-out range. Requires a game restart.",
+      "control": "toggle",
+      "applyAt": "restart",
+      "restartRequired": true,
+      "assetPreparation": true
+    }
+  }
+}

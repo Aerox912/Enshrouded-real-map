@@ -1,0 +1,20 @@
+{
+  "id": "esm-real-map",
+  "name": "HD Map",
+  "version": "0.3.0",
+  "authors": [
+    "Aerox912"
+  ],
+  "description": "Full 8K terrain for the Embervale world map, with optional extended zoom.",
+  "dependencies": [
+    {
+      "id": "shroudforge-api",
+      "version": "=1.0.0"
+    }
+  ],
+  "capabilities": [
+    "patch",
+    "runtime-register-dll",
+    "runtime"
+  ]
+}
