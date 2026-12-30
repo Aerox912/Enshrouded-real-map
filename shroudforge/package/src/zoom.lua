@@ -1,4 +1,4 @@
--- ESM Real Map: independent restart-only outer zoom preference.
+-- Real Map: independent restart-only outer zoom preference.
 -- Behavior inspired by deleclipse's Map Zoom OUT; implementation is original.
 local native_outer = 0.699999988079071 -- exact native float32 0.7
 local extended_outer = 0.3499999940395355 -- exact float32 0.35
@@ -9,34 +9,34 @@ local function structured(value)
 end
 
 local function require_dense(array, count, label)
-    assert(structured(array), "HD Map zoom: missing " .. label)
+    assert(structured(array), "Real Map zoom: missing " .. label)
     local seen = 0
     for key in pairs(array) do
         assert(type(key) == "number" and key % 1 == 0 and key >= 1 and key <= count,
-            "HD Map zoom: unsupported " .. label .. " shape")
+            "Real Map zoom: unsupported " .. label .. " shape")
         seen = seen + 1
     end
-    assert(seen == count, "HD Map zoom: unsupported " .. label .. " count")
+    assert(seen == count, "Real Map zoom: unsupported " .. label .. " count")
     for i = 1, count do
-        assert(structured(array[i]), "HD Map zoom: invalid " .. label .. " entry")
+        assert(structured(array[i]), "Real Map zoom: invalid " .. label .. " entry")
     end
 end
 
 local function validate(data, enabled)
-    assert(type(enabled) == "boolean", "HD Map zoom: ExtendedZoom must be boolean")
+    assert(type(enabled) == "boolean", "Real Map zoom: ExtendedZoom must be boolean")
     assert(structured(data) and structured(data.menu)
-        and structured(data.menu.map), "HD Map zoom: missing map configuration")
+        and structured(data.menu.map), "Real Map zoom: missing map configuration")
     local entries = data.menu.map.zoomConfigs
     require_dense(entries, 5, "zoomConfigs")
     for i = 1, 5 do
-        assert(type(entries[i].zoomScale) == "number", "HD Map zoom: invalid scale type")
+        assert(type(entries[i].zoomScale) == "number", "Real Map zoom: invalid scale type")
         require_dense(entries[i].isolineConfigs, 3, "isolineConfigs")
     end
     assert(entries[1].zoomScale == 16.0 and entries[2].zoomScale == 8.0
-        and entries[3].zoomScale == 4.0, "HD Map zoom: unsupported inner scales")
+        and entries[3].zoomScale == 4.0, "Real Map zoom: unsupported inner scales")
     local native = entries[4].zoomScale == 2.0 and entries[5].zoomScale == native_outer
     local extended = entries[4].zoomScale == 1.0 and entries[5].zoomScale == extended_outer
-    assert(native or extended, "HD Map zoom: unsupported or mixed outer scales")
+    assert(native or extended, "Real Map zoom: unsupported or mixed outer scales")
     return data
 end
 

@@ -8,7 +8,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parent
 PROFILE = json.loads((ROOT / "profile.json").read_bytes())
-MANIFEST = "VkLayer_ESM_hd_map_lod.json"
+MANIFEST = "VkLayer_real_map.json"
 LAYER = "hd_map_lod_layer.dll"
 PROVENANCE = "hd_map_lod_provenance.json"
 
@@ -69,7 +69,7 @@ def seal(folder):
         "schemaVersion": 1,
         "packageId": PROFILE["package"],
         "processTarget": "client",
-        "adapter": record("esm_real_map_native_adapter.dll"),
+        "adapter": record("real_map_native_adapter.dll"),
         "layer": {
             "name": "VK_LAYER_ESM_hd_map_lod",
             "manifest": record(MANIFEST),
@@ -77,7 +77,7 @@ def seal(folder):
         },
         "provenance": record(PROVENANCE),
     }
-    (folder / "esm_real_map_native_adapter.json").write_bytes(
+    (folder / "real_map_native_adapter.json").write_bytes(
         json.dumps(metadata, separators=(",", ":")).encode()
     )
 

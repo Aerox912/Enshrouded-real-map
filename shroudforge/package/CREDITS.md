@@ -1,6 +1,6 @@
-# HD Map credits
+# Real Map credits
 
-Aerox912 maintains the HD Map integration. HD map artwork and its derived shader are included with permission from the content owner. The artwork belongs to its original creator. Keen Games created Enshrouded and its game assets.
+Aerox912 maintains the Real Map integration. HD map artwork and its derived shader are included with permission from the content owner. The artwork belongs to its original creator. Keen Games created Enshrouded and its game assets.
 
 The optional extended zoom is inspired by deleclipse’s [Map Zoom OUT](https://www.nexusmods.com/enshrouded/mods/164). Its code is independent of that mod.
 

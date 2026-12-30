@@ -1,4 +1,4 @@
-# ESM Real Map Research Tools
+# Real Map Research Tools
 
 This private package preserves four accepted Rust research examples as separate Cargo example targets. It is a proof and tooling package only: it does not implement the playable map replacement, fog settings or toggles, ESM Loader integration, or a game mod. The approved default-On settings design remains unimplemented.
 

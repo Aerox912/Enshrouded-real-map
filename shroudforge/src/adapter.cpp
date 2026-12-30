@@ -21,10 +21,10 @@ using namespace HdMapLod::Adapter;
 
 static_assert(noexcept(std::declval<std::wstring&>().swap(std::declval<std::wstring&>())));
 static_assert(sizeof(void*) == 8);
-constexpr wchar_t AdapterFileName[] = L"esm_real_map_native_adapter.dll";
-constexpr wchar_t AdapterManifestName[] = L"esm_real_map_native_adapter.json";
+constexpr wchar_t AdapterFileName[] = L"real_map_native_adapter.dll";
+constexpr wchar_t AdapterManifestName[] = L"real_map_native_adapter.json";
 constexpr wchar_t LayerFileName[] = L"hd_map_lod_layer.dll";
-constexpr wchar_t LayerManifestName[] = L"VkLayer_ESM_hd_map_lod.json";
+constexpr wchar_t LayerManifestName[] = L"VkLayer_real_map.json";
 constexpr wchar_t ProvenanceFileName[] = L"hd_map_lod_provenance.json";
 constexpr wchar_t AddLayerPathVariable[] = L"VK_ADD_LAYER_PATH";
 constexpr wchar_t InstanceLayersVariable[] = L"VK_INSTANCE_LAYERS";
@@ -184,9 +184,9 @@ bool IdentifyFile(const std::filesystem::path& path, std::uint64_t maximum,
 }
 
 std::string BuildAdapterManifest(const FileIdentity& adapter) {
-    return std::string("{\"schemaVersion\":1,\"packageId\":\"esm-real-map\",\"processTarget\":\"client\",\"adapter\":{\"file\":\"esm_real_map_native_adapter.dll\",\"bytes\":") +
+    return std::string("{\"schemaVersion\":1,\"packageId\":\"esm-real-map\",\"processTarget\":\"client\",\"adapter\":{\"file\":\"real_map_native_adapter.dll\",\"bytes\":") +
         std::to_string(adapter.bytes) + ",\"sha256\":\"" + adapter.sha256 +
-        "\"},\"layer\":{\"name\":\"VK_LAYER_ESM_hd_map_lod\",\"manifest\":{\"file\":\"VkLayer_ESM_hd_map_lod.json\",\"bytes\":" +
+        "\"},\"layer\":{\"name\":\"VK_LAYER_ESM_hd_map_lod\",\"manifest\":{\"file\":\"VkLayer_real_map.json\",\"bytes\":" +
         std::to_string(ESM_HD_MAP_LAYER_MANIFEST_BYTES) + ",\"sha256\":\"" + ESM_HD_MAP_LAYER_MANIFEST_SHA256 +
         "\"},\"library\":{\"file\":\"hd_map_lod_layer.dll\",\"bytes\":" +
         std::to_string(ESM_HD_MAP_LAYER_DLL_BYTES) + ",\"sha256\":\"" + ESM_HD_MAP_LAYER_DLL_SHA256 +
